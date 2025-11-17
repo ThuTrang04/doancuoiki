@@ -1,0 +1,162 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #1a1a1a;
+  color: #fff;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+  color: #ffffff;
+  margin-bottom: 30px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.truyen {
+  background-color: #060505;
+  display: flex;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 0 5px rgba(255, 255, 255, 0.1);
+  transition: transform 0.2s;
+}
+
+.truyen:hover {
+  transform: scale(1.02);
+}
+
+.truyen img {
+  width: 120px;
+  height: 160px;
+  object-fit: cover;
+}
+
+.info {
+  padding: 15px;
+  flex: 1;
+}
+
+.info h2 {
+  margin: 0 0 8px;
+  color: #ffffff;
+}
+
+.info p {
+  margin: 4px 0;
+  font-size: 0.9rem;
+  color: #ccc;
+}
+
+.desc {
+  font-style: italic;
+  color: #aaa;
+}
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #000000; /* Màu nền cho body, không phải footer */
+}
+
+.site-footer {
+    background-color: #212529; /* Màu nền của footer tương tự hình ảnh */
+    color: #ffffff;
+    padding: 20px 0;
+    font-size: 14px;
+    position: relative; /* Cho phép định vị mũi tên lên */
+    min-height: 150px; /* Đảm bảo footer có đủ chiều cao */
+    display: flex;
+    align-items: center; /* Căn giữa theo chiều dọc */
+    justify-content: center; /* Căn giữa nội dung footer */
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 90%; /* Điều chỉnh chiều rộng nội dung footer */
+    max-width: 1200px; /* Giới hạn chiều rộng tối đa */
+    margin: 0 auto;
+    flex-wrap: wrap; /* Cho phép các phần tử xuống dòng trên màn hình nhỏ */
+}
+
+.footer-left {
+    text-align: left;
+    margin-right: 20px; /* Khoảng cách với phần bên phải */
+}
+
+.footer-left p {
+    margin: 5px 0;
+}
+
+.footer-left a {
+    color: #007bff; /* Màu xanh cho liên kết */
+    text-decoration: none;
+}
+
+.footer-left a:hover {
+    text-decoration: underline;
+}
+
+.footer-right {
+    display: flex;
+    justify-content: flex-end;
+}
+
+/* Định dạng cho Facebook Page Plugin (có thể cần điều chỉnh thêm với CSS của FB) */
+.fb-page {
+    border: none; /* Bỏ viền mặc định của iframe */
+    overflow: hidden; /* Ẩn phần bị tràn nếu có */
+    background-color: #000000; /* Đặt nền trắng cho iframe */
+    border-radius: 5px; /* Bo góc nhẹ */
+}
+
+.scroll-to-top {
+    position: absolute;
+    bottom: 20px; /* Cách đáy 10px */
+    right: 20px; /* Cách phải 10px */
+    background-color: #b13131; /* Màu đỏ tương tự hình ảnh */
+    color: #111010;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 24px;
+    text-decoration: none;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    transition: background-color 0.3s ease;
+}
+
+.scroll-to-top:hover {
+    background-color: #c82333; /* Màu đỏ đậm hơn khi hover */
+}
+
+/* Responsive adjustments */
+@media (max-width: 200px) {
+    .footer-content {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .footer-left {
+        margin-right: 0;
+        margin-bottom: 20px;
+    }
+
+    .footer-right {
+        justify-content: center;
+    }
+}
